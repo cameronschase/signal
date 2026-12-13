@@ -4,14 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>Contact Cameron Chase securely</title>
+<title>Contact Me Securely</title>
 <meta name="description" content="Cameron Chase's Signal contact and PGP public key.">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="stylesheet" href="style.css">
+<script src="theme-init.js"></script>
 <script src="script.js" defer></script>
 </head>
 <body>
 
 <main class="wrap">
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
   <header class="page-head">
     <h1>Cameron Chase</h1>
     <p>How to reach me securely: Signal for messages, PGP for email.</p>
@@ -33,15 +36,10 @@
     </section>
 
     <section class="card" aria-labelledby="pgp-h">
-      <h2 id="pgp-h">PGP public key</h2>
+      <h2 id="pgp-h">PGP Public Key</h2>
       <p>For encrypted email, use this key.</p>
       <p class="label" id="fpr-label">Fingerprint</p>
       <p class="fingerprint" aria-labelledby="fpr-label">9224 751B 56D9 396C 3667 3412 D84F E7F6 FE74 4EB7</p>
-      <p class="warning">
-        <strong>Verify before use.</strong> This page is served through GitHub and Cloudflare, and either could
-        change it. Check that the fingerprint matches a second source:
-        <a href="https://keys.openpgp.org/search?q=9224751B56D9396C36673412D84FE7F6FE744EB7" rel="noopener">keys.openpgp.org</a>.
-      </p>
       <div class="actions">
         <button class="button primary" type="button" id="copyKey">Copy public key</button>
         <a class="button" href="cameron-chase.asc" download>Download .asc</a>
